@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Seashell - Onix</title>
+
+    <link rel="stylesheet" href="./style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <nav class="fixed z-10 w-full py-5 lg:py-[1.5vw] bg-transparent">
+        <div class="wrapper mx-auto flex items-center justify-between">
+            <a href="./index.html"><img src="./assets/black-logo.svg" class="w-25 lg:w-[10vw]" alt="Onix"></a>
+
+            <ul class="hidden lg:flex items-center gap-5 lg:gap-[1.5vw]">
+                <li><a href="./shop.html">Shop</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="./inspiration.html">Inspirations</a></li>
+            </ul>
+
+            <div
+                class="hidden lg:flex items-center gap-2 border border-black rounded-full px-4 py-2 lg:px-[1.12vw] lg:py-[0.5vw]">
+                <input type="text" placeholder="Search for products..."
+                    class="text-md lg:text-[1.1vw] text-black bg-transparent outline-none placeholder:text-black/60 w-48 lg:w-[12vw]">
+                <img src="./assets/dark.svg" class="w-[1.5vw]" alt="">
+            </div>
+
+            <button class="lg:hidden text-black text-2xl!" id="navToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+        </div>
+
+        <div id="mobileMenu" class="lg:hidden hidden mt-3">
+            <div class="wrapper">
+                <div class="flex flex-col gap-4 bg-black/60 backdrop-blur-sm rounded-2xl px-5 py-4">
+                    <ul class="flex flex-col gap-3">
+                        <li><a href="./shop.html" class="text-black">Shop</a></li>
+                        <li><a href="#" class="text-black">Products</a></li>
+                        <li><a href="./inspiration.html" class="text-black">Inspirations</a></li>
+                    </ul>
+
+                    <div class="flex items-center justify-between gap-2 border border-black rounded-full px-4 py-2">
+                        <input type="text" placeholder="Search for products..."
+                            class="text-sm text-black bg-transparent outline-none placeholder:text-black/60">
+                        <img src="./assets/dark.svg" class="w-4" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-24 lg:pt-[8vw] pb-12 lg:pb-[6vw]">
+        <div class="wrapper">
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-[3vw] items-start">
+                <div class="w-full lg:w-[72%] flex flex-col gap-5 lg:gap-[2vw]">
+                    <div class="w-full aspect-[4/3] lg:aspect-[6/5] rounded-3xl lg:rounded-[2vw] overflow-hidden shadow-lg bg-gray-100">
+                        <img id="productImage1" src="./assets/e-3.png" alt="" class="w-full h-full object-cover">
+                    </div>
+                    <div class="w-full aspect-[4/3] lg:aspect-[6/5] rounded-3xl lg:rounded-[2vw] overflow-hidden shadow-lg bg-gray-100">
+                        <img id="productImage2" src="./assets/e-3.png" alt="" class="w-full h-full object-cover">
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-[28%] lg:pt-0 sticky lg:top-[5vw]">
+                    <nav class="text-xs lg:text-[0.7vw] text-black/70 mb-4 lg:mb-[1.2vw] uppercase tracking-wide">
+                        <a href="./index.html" class="underline text-black font-bold">Home</a>
+                        <span class="mx-1">&gt;</span>
+                        <a href="./shop.html" class="underline text-black font-bold">Limestone</a>
+                        <span class="mx-1">&gt;</span>
+                        <span id="breadcrumbProduct" class="font-semibold text-gray-500">Seashell</span>
+                    </nav>
+
+                    <h1 id="productTitle" class="text-3xl lg:text-[2.5vw] font-semibold mb-6 lg:mb-[1.5vw]">Seashell</h1>
+
+                    <div class="mb-6 lg:mb-[1.8vw]">
+                        <h3 class="text-sm lg:text-[0.9vw] font-semibold uppercase mb-3 lg:mb-[0.8vw]">Overview</h3>
+                        <ul class="text-sm lg:text-[0.83vw] text-black/90 space-y-1 lg:space-y-[0.3vw]">
+                            <li>Dimensions: 400x400, 400x600</li>
+                            <li>Set widths x Random lengths</li>
+                            <li>French Pattern</li>
+                            <li>Bespoke Profiles</li>
+                            <li>Thickness: 13mm, 15mm, 20mm, 30mm</li>
+                        </ul>
+                    </div>
+
+                    <div class="mb-6 lg:mb-[1.8vw]">
+                        <h3 class="text-sm lg:text-[0.9vw] font-semibold uppercase mb-3 lg:mb-[0.8vw]">Categories</h3>
+                        <div class="flex flex-wrap justify-between gap-2">
+                            <a href="./shop.html" class="text-sm lg:text-[0.8vw] font-semibold underline">Limestone</a>
+                            <a href="./shop.html" class="text-sm lg:text-[0.8vw] font-semibold underline">New Arrivals</a>
+                        </div>
+                    </div>
+
+                    <div class="mb-8 lg:mb-[2.5vw]">
+                        <h3 class="text-sm lg:text-[0.9vw] font-semibold uppercase mb-3 lg:mb-[0.8vw]">Tags</h3>
+                        <div class="grid grid-cols-2 gap-x-6 gap-y-1 lg:gap-y-[0.3vw] text-sm lg:text-[0.83vw]">
+                            <span>Acid Wash</span>
+                            <span>Honed</span>
+                            <span>Tumbled</span>
+                            <span>Sandblast</span>
+                            <span>Bush-Hammered</span>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col gap-3 lg:gap-[0.8vw]">
+                        <a href="#" class="inline-block w-full lg:w-auto text-center py-3 lg:py-[0.8vw] px-6 lg:px-[1.8vw] rounded-full bg-black text-white font-semibold text-sm lg:text-[0.9vw] hover:opacity-90 transition-opacity">
+                            Visualize in your room
+                        </a>
+                        <a href="#" class="inline-block w-full lg:w-auto text-center py-3 lg:py-[0.8vw] px-6 lg:px-[1.8vw] rounded-full border-2 border-black font-semibold text-sm lg:text-[0.9vw] hover:bg-black hover:text-white transition-colors">
+                            Order sample
+                        </a>
+                        <a href="#" class="text-sm lg:text-[0.9vw] text-center font-medium underline mt-1 hover:opacity-80">
+                            Download material
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-12 lg:pt-[8vw]">
+                <h2 class="mb-10 lg:mb-[2vw]">
+                    Related Products
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <a href="./product-detail.html?product=tora-limestone" class="flex flex-col gap-4 group/card hover:opacity-90 transition-opacity">
+                        <div class="w-full h-52 lg:h-[28vw] overflow-hidden bg-[url('./assets/e-1.png')] bg-cover bg-center shadow-md"></div>
+                        <h6>Tora Limestone</h6>
+                    </a>
+                    <a href="./product-detail.html?product=sinai-grey" class="flex flex-col gap-4 group/card hover:opacity-90 transition-opacity">
+                        <div class="w-full h-52 lg:h-[28vw] overflow-hidden bg-[url('./assets/e-2.png')] bg-cover bg-center shadow-md"></div>
+                        <h6>Sinai Grey</h6>
+                    </a>
+                    <a href="./product-detail.html?product=seashell" class="flex flex-col gap-4 group/card hover:opacity-90 transition-opacity">
+                        <div class="w-full h-52 lg:h-[28vw] overflow-hidden bg-[url('./assets/e-3.png')] bg-cover bg-center shadow-md"></div>
+                        <h6>Seashell</h6>
+                    </a>
+                    <a href="./product-detail.html?product=sahara-creme" class="flex flex-col gap-4 group/card hover:opacity-90 transition-opacity">
+                        <div class="w-full h-52 lg:h-[28vw] overflow-hidden bg-[url('./assets/e-4.png')] bg-cover bg-center shadow-md"></div>
+                        <h6>Sahara Creme</h6>
+                    </a>
+                    <a href="./product-detail.html?product=pacific-grey" class="flex flex-col gap-4 group/card hover:opacity-90 transition-opacity">
+                        <div class="w-full h-52 lg:h-[28vw] overflow-hidden bg-[url('./assets/e-5.png')] bg-cover bg-center shadow-md"></div>
+                        <h6>Pacific Grey</h6>
+                    </a>
+                    <a href="./product-detail.html?product=dijon" class="flex flex-col gap-4 group/card hover:opacity-90 transition-opacity">
+                        <div class="w-full h-52 lg:h-[28vw] overflow-hidden bg-[url('./assets/e-6.png')] bg-cover bg-center shadow-md"></div>
+                        <h6>Dijon</h6>
+                    </a>
+                    <a href="./product-detail.html?product=dijon" class="flex flex-col gap-4 group/card hover:opacity-90 transition-opacity">
+                        <div class="w-full h-52 lg:h-[28vw] overflow-hidden bg-[url('./assets/e-6.png')] bg-cover bg-center shadow-md"></div>
+                        <h6>Dijon</h6>
+                    </a>
+                    <a href="./product-detail.html?product=atlantic-grey" class="flex flex-col gap-4 group/card hover:opacity-90 transition-opacity">
+                        <div class="w-full h-52 lg:h-[28vw] overflow-hidden bg-[url('./assets/e-7.png')] bg-cover bg-center shadow-md"></div>
+                        <h6>Atlantic Grey</h6>
+                    </a>
+                    <a href="./product-detail.html?product=ash-grey" class="flex flex-col gap-4 group/card hover:opacity-90 transition-opacity">
+                        <div class="w-full h-52 lg:h-[28vw] overflow-hidden bg-[url('./assets/e-8.png')] bg-cover bg-center shadow-md"></div>
+                        <h6>Ash Grey</h6>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-black text-white py-10 lg:py-[3.5vw]">
+        <div class="wrapper flex flex-col gap-8 lg:flex-row lg:items-start lg:justify-between">
+            <div class="flex-1">
+                <img src="./assets/logo.svg" alt="Onix logo" class="w-32 lg:w-[10vw] mb-3 lg:mb-[1vw]">
+                <p class="text-xs lg:text-[0.75vw] text-white/60">
+                    marble &amp; granite
+                </p>
+            </div>
+
+            <div class="flex-1 flex flex-col gap-10 lg:gap-[4vw] items-end justify-between lg:justify-end">
+                <div class="flex flex-wrap gap-2 lg:gap-[3vw]">
+                    <a href="./shop.html" class="text-sm lg:text-[0.83vw]">Shop</a>
+                    <a href="#" class="text-sm lg:text-[0.83vw]">Products</a>
+                    <a href="./inspiration.html" class="text-sm lg:text-[0.83vw]">Inspirations</a>
+                    <a href="./our-factory.html" class="text-sm lg:text-[0.83vw]">Our Factory</a>
+                </div>
+
+                <div class="flex-1 lg:w-[57%]">
+                    <p class="font-semibold mb-3 lg:mb-[0.8vw] text-sm lg:text-[0.83vw]">
+                        Subscribe to our monthly updates
+                    </p>
+                    <div
+                        class="flex items-center gap-3 border border-white/40 rounded-full px-4 py-2 lg:px-[1.5vw] lg:py-[0.6vw]">
+                        <input type="email" placeholder="Enter Your Email Address to Subscribe..."
+                            class="flex-1 bg-transparent outline-none text-xs lg:text-[0.75vw] placeholder:text-white/40">
+                        <button type="button" class="text-white text-lg lg:text-[1.1vw] leading-none">
+                            &#10148;
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-6 lg:mt-[2vw] border-t border-white/10">
+            <div class="wrapper pt-7 lg:pt-[1.5vw]">
+                <p class="text-center text-[10px] lg:text-[0.7vw] text-white/50 mb-0!">
+                    All copyrights belong to Onix, 2026
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./script.js"></script>
+    <script>
+        (function () {
+            var slugMap = {
+                "tora-limestone": { name: "Tora Limestone", image: "e-1" },
+                "sinai-grey": { name: "Sinai Grey", image: "e-2" },
+                "seashell": { name: "Seashell", image: "e-3" },
+                "sahara-creme": { name: "Sahara Creme", image: "e-4" },
+                "pacific-grey": { name: "Pacific Grey", image: "e-5" },
+                "dijon": { name: "Dijon", image: "e-6" },
+                "atlantic-grey": { name: "Atlantic Grey", image: "e-7" },
+                "ash-grey": { name: "Ash Grey", image: "e-8" }
+            };
+            var params = new URLSearchParams(window.location.search);
+            var slug = params.get("product");
+            var product = slug && slugMap[slug] ? slugMap[slug] : slugMap["seashell"];
+            var titleEl = document.getElementById("productTitle");
+            var breadcrumbEl = document.getElementById("breadcrumbProduct");
+            var img1 = document.getElementById("productImage1");
+            var img2 = document.getElementById("productImage2");
+            if (titleEl) titleEl.textContent = product.name;
+            if (breadcrumbEl) breadcrumbEl.textContent = product.name;
+            if (document.title) document.title = product.name + " - Onix";
+            if (img1) { img1.src = "./assets/" + product.image + ".png"; img1.alt = product.name + " limestone"; }
+            if (img2) { img2.src = "./assets/" + product.image + ".png"; img2.alt = product.name + " texture"; }
+        })();
+    </script>
+</body>
+
+</html>
