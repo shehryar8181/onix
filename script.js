@@ -42,6 +42,10 @@
     var limestoneSection = document.getElementById("limestoneSection");
     var productSlides = document.querySelectorAll(".productSwiper .product-slide");
     if (limestoneSection && productSlides.length) {
+        productSlides.forEach(function (s) { s.classList.remove("active"); });
+        productSlides[0].classList.add("active");
+        limestoneSection.classList.remove("hidden");
+
         productSlides.forEach(function (slide) {
             slide.addEventListener("click", function () {
                 productSlides.forEach(function (s) { s.classList.remove("active"); });
