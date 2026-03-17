@@ -15,6 +15,30 @@ body {
     background-color: #FEFDFB;
 }
 
+.site-nav {
+    transition: background-color 220ms ease, color 220ms ease;
+}
+
+.site-nav.is-scrolled {
+    color: #fff;
+}
+
+.site-nav.is-scrolled a {
+    color: inherit !important;
+}
+
+.site-nav.is-scrolled .border-black {
+    border-color: rgba(255, 255, 255, 0.45) !important;
+}
+
+.site-nav.is-scrolled input {
+    color: #fff !important;
+}
+
+.site-nav.is-scrolled input::placeholder {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
 .font-mont {
     font-family: 'Montserrat', sans-serif;
 }
